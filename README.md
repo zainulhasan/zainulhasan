@@ -1,15 +1,37 @@
 # Hi, I'm Zain 👋
 
-**Senior Full-Stack Engineer & Technical Lead** — I build and ship large-scale web platforms, and I like owning the whole path from the UI to the pipeline that deploys it.
+**Software & Cloud Architect · Technical Lead**
 
-10+ years of experience architecting web applications and leading DevOps transformations for international clients, including the **United Nations World Food Programme**.
+I design systems that scale and teams can actually run: from the frontend platform to the pipeline and cluster that ship it. 10+ years of experience architecting web applications and leading DevOps transformations for international clients, including the **United Nations World Food Programme**.
 
-## What I work on
+## How I architect
 
-- **Frontend platforms**: Vue / Nuxt and React / Next.js with TypeScript, shared component libraries, multi-brand setups
-- **Backend & messaging**: Node.js, Go, Laravel, Kafka, RabbitMQ
-- **Cloud & delivery**: AWS, Kubernetes, Docker, GitHub Actions, Helm / Helmfile, Jenkins
-- **Data**: PostgreSQL, MySQL, MongoDB, Redis
+- **Start from constraints**: traffic, team size, failure modes and cost come before the tech choice.
+- **Shared core, thin edges**: one platform layer, many deployable apps (multi-brand frontends, API gateways, adapters).
+- **Everything as code**: environments, infra and deploys live in Git, reviewed like any other change.
+- **Operable by default**: health checks, observability and rollback are part of the design, not a follow-up.
+
+```mermaid
+flowchart LR
+  U[Users] --> CDN[CDN / Edge]
+  CDN --> FE[Frontend apps<br/>Nuxt · Next.js]
+  FE --> GW[API gateway]
+  GW --> SVC[Services<br/>Go · Node · Laravel]
+  SVC --> MQ[[Kafka / RabbitMQ]]
+  SVC --> DB[(PostgreSQL · MySQL · Redis)]
+  GH[GitHub Actions] --> K8S[Kubernetes<br/>Helm / Helmfile]
+  K8S -.runs.-> FE
+  K8S -.runs.-> SVC
+```
+
+## Focus areas
+
+| Area | What I do |
+|---|---|
+| **Frontend platforms** | Vue / Nuxt, React / Next.js, TypeScript, shared component and config layers |
+| **Backend & integration** | Node.js, Go, Laravel, event-driven design with Kafka and RabbitMQ |
+| **Cloud & delivery** | AWS, Kubernetes, Docker, GitHub Actions, Helm / Helmfile, Jenkins |
+| **Data** | PostgreSQL, MySQL, MongoDB, Redis |
 
 ## Featured projects
 
