@@ -1,93 +1,48 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6F9EE8&center=true&vCenter=true&random=false&width=435&lines=Hi+%F0%9F%91%8B%2C+I'm+Zain;Full+Stack+Developer;DevOps+Engineer;Cloud+Architect" alt="Typing SVG" />
-</div>
+# Hi, I'm Zain 👋
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=zainulhasan&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="zainulhasan" />
-</div>
+**Senior Full-Stack Engineer & Technical Lead** — I build and ship large-scale web platforms, and I like owning the whole path from the UI to the pipeline that deploys it.
 
-<h2 align="center">🚀 Technical Leader & Full Stack Developer</h2>
+10+ years of experience architecting web applications and leading DevOps transformations for international clients, including the **United Nations World Food Programme**.
 
-<p align="center">
-Creative and innovative technical leader with 7+ years of experience architecting large-scale web applications and leading DevOps transformations. Proven expertise in optimizing development workflows, implementing CI/CD practices, and delivering enterprise-level solutions for international clients, including the United Nations World Food Programme.
-</p>
+## What I work on
 
-<h3 align="center">🛠️ Technical Arsenal</h3>
+- **Frontend platforms**: Vue / Nuxt and React / Next.js with TypeScript, shared component libraries, multi-brand setups
+- **Backend & messaging**: Node.js, Go, Laravel, Kafka, RabbitMQ
+- **Cloud & delivery**: AWS, Kubernetes, Docker, GitHub Actions, Helm / Helmfile, Jenkins
+- **Data**: PostgreSQL, MySQL, MongoDB, Redis
 
-<details open>
-<summary><b>Frontend Development</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Nuxt.js-00DC82?style=for-the-badge&logo=nuxt.js&logoColor=white" alt="Nuxt.js" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-</p>
-</details>
+## Featured projects
 
-<details open>
-<summary><b>Backend Development</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" />
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white" alt="Kafka" />
-</p>
-</details>
+| Project | What it is |
+|---|---|
+| [**RcloneGUI**](https://github.com/zainulhasan/RcloneGUI) | Free, open-source desktop GUI for rclone. Tauri 2 + React 19 + TypeScript, talks to rclone through its RC API. |
+| [**authenticator-enhanced**](https://github.com/zainulhasan/authenticator-enhanced) | Actively maintained continuation of the Authenticator 2FA browser extension. |
+| [**30-days-js-interview-prep**](https://github.com/zainulhasan/30-days-js-interview-prep) | 30 days of DSA in JavaScript: an interactive, animated study course. |
+| [**cka**](https://github.com/zainulhasan/cka) · [**rhcsa**](https://github.com/zainulhasan/rhcsa) | My Kubernetes (CKA) and Red Hat (RHCSA) certification study notes and labs. |
+| [**log-analyzer**](https://github.com/zainulhasan/log-analyzer) | A small tool for digging through logs. |
 
-<details open>
-<summary><b>DevOps & Cloud</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoft-azure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/GitLab_CI-FCA121?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab CI" />
-</p>
-</details>
+## Tech stack
 
-<details open>
-<summary><b>Database Management</b></summary>
-<br>
-<p align="center">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
-</details>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-42B883?style=flat-square&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-<h3 align="center">📊 GitHub Analytics</h3>
+## Get in touch
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=zainulhasan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/syed-zain-ul-hasan-9575b4ba)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/hassan9224)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/zain)
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=zainulhasan&theme=tokyonight&no-frame=true&row=1&column=7" alt="trophy" />
-</p>
-
-<h3 align="center">🤝 Connect with me</h3>
-
-<p align="center">
-  <a href="https://twitter.com/hassan9224" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-  <a href="https://linkedin.com/in/syed-zain-ul-hasan-9575b4ba" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://stackoverflow.com/users/zain" target="_blank">
-    <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" />
-  </a>
-</p>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
-<p align="center">🌍 Currently based in Bangkok, Thailand</p>
+📍 Based in Manila, Philippines
